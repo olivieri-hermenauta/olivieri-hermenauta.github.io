@@ -281,3 +281,12 @@ Não queria morrer. Nunca, em toda a sua vida, tivera tanta vontade de viver.
 Ouviu a mensagem do filho pela quarta vez, sem prestar atenção às palavras, só à voz. Não a apagou. Guardou o celular na bolsa, ao lado dos ímãs, levantou-se e dirigiu-se ao portão de embarque.
 
 Os trinta dias de festa haviam terminado.
+
+---
+
+<div style="text-align: center; margin: 2rem 0;">
+  <p><em>Did you enjoy this story?</em></p>
+  <!-- LikeBtn.com BEGIN -->
+  <span class="likebtn-wrapper"></span>
+  <script>(function(d,e,s){if(d.getElementById("likebtn_wjs"))return;a=d.createElement(e);m=d.getElementsByTagName(e)[0];a.async=1;a.id="likebtn_wjs";a.src=s;m.parentNode.insertBefore(a, m)})(document,"script","//w.likebtn.com/js/w/widget.js");</script>
+  <!-- LikeBtn.com END -->
