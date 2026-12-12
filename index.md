@@ -58,4 +58,4 @@ Essays on artificial intelligence, language, and interpretation.
 - [O algoritmo de Mefistófoles](fausto)
 - [O terror em forma de evidência](não-mexa03)
 - [Four Pence for a Bed](four-pence-for-a-bed)
-- [30 dias de festa](trinta dias)
+- [30 dias de festa](trinta-dias)
